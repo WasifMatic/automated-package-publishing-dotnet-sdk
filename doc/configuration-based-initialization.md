@@ -54,8 +54,6 @@ var client = APIMATICCalculatorClient.Builder
         "Address": "http://localhost:3000",
         "Port": 8080,
         "Tunnel": false,
-        "User": "username",
-        "Pass": "password",
       }
     }
   }
