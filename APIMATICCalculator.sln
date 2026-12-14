@@ -2,7 +2,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 15
 VisualStudioVersion = 15.0.26430.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIMATICCalculator.Standard", "APIMATICCalculator.Standard/APIMATICCalculator.Standard.csproj", "{0e0f2d77-916b-4fd4-834b-9ddbfc767db8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "APIMATICCalculator.Standard", "APIMATICCalculator.Standard/APIMATICCalculator.Standard.csproj", "{6d336f98-430c-4dd5-8aa1-254dce770d89}"
 EndProject
 Global
     GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -10,10 +10,10 @@ Global
         Release|Any CPU = Release|Any CPU
     EndGlobalSection
     GlobalSection(ProjectConfigurationPlatforms) = postSolution
-        {0e0f2d77-916b-4fd4-834b-9ddbfc767db8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-        {0e0f2d77-916b-4fd4-834b-9ddbfc767db8}.Debug|Any CPU.Build.0 = Debug|Any CPU
-        {0e0f2d77-916b-4fd4-834b-9ddbfc767db8}.Release|Any CPU.ActiveCfg = Release|Any CPU
-        {0e0f2d77-916b-4fd4-834b-9ddbfc767db8}.Release|Any CPU.Build.0 = Release|Any CPU
+        {6d336f98-430c-4dd5-8aa1-254dce770d89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {6d336f98-430c-4dd5-8aa1-254dce770d89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {6d336f98-430c-4dd5-8aa1-254dce770d89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {6d336f98-430c-4dd5-8aa1-254dce770d89}.Release|Any CPU.Build.0 = Release|Any CPU
     EndGlobalSection
     GlobalSection(SolutionProperties) = preSolution
         HideSolutionNode = FALSE
